@@ -63,7 +63,7 @@ antisnowflake = KochAntiSnowflake(
 )
 
 
-# Display all fractals
+
 sierpinski.plot()
 snowflake.plot()
 antisnowflake.plot()
