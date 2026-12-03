@@ -241,7 +241,6 @@ class SierpinskiTriangle:
                 color=selected_colour
             )
 
-        # Scale the axes according to size
         margin = self.size * 0.2
 
         ax.set_xlim(
