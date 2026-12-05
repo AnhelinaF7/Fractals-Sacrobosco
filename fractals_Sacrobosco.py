@@ -3,7 +3,6 @@ import matplotlib.pyplot as plt
 
 
 class KochAntiSnowflake:
-
     def __init__(
         self,
         depth=3,
@@ -222,7 +221,6 @@ class SierpinskiTriangle:
 
         ax.set_facecolor(selected_background)
 
-        # Centre the fractal
         centred_triangles = [
             triangle - np.array([0, height / 6])
             for triangle in triangles
@@ -275,7 +273,6 @@ class SierpinskiTriangle:
 
 
 class KochSnowflake:
-
 
     def __init__(
             self,
